@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+transformers>=4.56,<6
+tokenizers
+torch>=2.4
